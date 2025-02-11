@@ -17,7 +17,7 @@ Arreglar ejemplos VectorAndMatrix AppendToFile
 Fotocelda 
 Relevos 
 
-Functions:
+# Functions:
 constrain(x, a, b)
 map()
 long map(long x, long in_min, long in_max, long out_min, long out_max)
@@ -27,7 +27,7 @@ long map(long x, long in_min, long in_max, long out_min, long out_max)
 mi()
 max()
 
-Interfaces:
+# Interfaces:
 I2C
 SPI
 MATRIX
