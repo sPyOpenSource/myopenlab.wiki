@@ -1,4 +1,4 @@
-1. Fix Setter y Getter for Array Type
+- [ ] Fix Setter y Getter for Array Type
 Poner en la Ayuda la ubicacin del componente dentro de la paleta de elementos
 2. Nodo splitter notifica en proccess error
 Blink Automtico? booleans
