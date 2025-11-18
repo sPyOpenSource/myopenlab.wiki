@@ -1,4 +1,4 @@
-- [ ] Fix Setter y Getter for Array Type
+- [ ] Fix Setter and Getter for Array Type
 Poner en la Ayuda la ubicacin del componente dentro de la paleta de elementos
 - [ ] Nodo splitter notifica en proccess error
 Blink Automtico? booleans
@@ -7,11 +7,11 @@ Bombas de Agua
 Teclado 
 - [ ] Display 7S
 Clima
-Resistencia y quemadores
+Resistencia and quemadores
 Cilindro Neumtico
 Banda Transportadora
 Arreglar ejemplos VectorAndMatrix AppendToFile
-- [ ] y Server TCP
+- [ ] Server TCP
 - [ ] Servomotor
 - [ ] Ventilador
 Fotocelda 
