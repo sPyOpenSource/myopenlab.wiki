@@ -1,4 +1,4 @@
-# EPISODE 1 — What Is MyOpenLab? (And Why It's Not LabVIEW)
+# EPISODE 1 — What Is MyOpenLab?
 
 **Target length:** 6-10 minutes  
 **Concrete win:** Viewer installs MyOpenLab, opens a project, places two elements, wires them, and runs a simulation.
